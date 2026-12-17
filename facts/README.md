@@ -156,7 +156,7 @@ HOP RTT       ADDRESS
 
 ![Facts screenshot 2](facts-02.png)
 
-- /admin —> /admin/login
+- /admin : > /admin/login
 
 ![Facts screenshot 3](facts-03.png)
 
