@@ -9,3 +9,6 @@ these writeups live on the research site at
 - [Expressway (HTB Linux, Easy)](expressway/README.md): UDP/IKE enumeration,
   PSK hash cracking, SSH access, and sudo CVE-2025-32463 privilege escalation
   to root. [Published writeup](https://nab6eel.github.io/htb-expressway-linux-writeup/)
+- [TwoMillion (HTB Linux, Easy)](twomillion/README.md): invite code generation,
+  API admin escalation, VPN command injection, and OverlayFS CVE-2023-0386
+  privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-twomillion-linux-writeup/)
