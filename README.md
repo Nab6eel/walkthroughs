@@ -13,3 +13,4 @@ these writeups live on the research site at
   API admin escalation, VPN command injection, and OverlayFS CVE-2023-0386
   privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-twomillion-linux-writeup/)
 - [Conversor (HTB Linux, Easy)](conversor/README.md): XSLT RCE via lxml, cronjob exploitation, MD5 hash cracking, and needrestart CVE-2024-48990 privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-conversor-linux-writeup/)
+- [Gavel](https://github.com/Nab6eel/walkthroughs/tree/main/gavel): Git exposure via .git directory, PDO prepared statement SQL injection, bcrypt hash cracking, admin panel RCE, and gavel-util php.ini privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-gavel-linux-writeup/)
