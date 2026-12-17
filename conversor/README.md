@@ -389,7 +389,7 @@ fismathack@conversor:~$
 
 `needrestart 3.7` found a version
 
-The application is vulnerable to **CVE-2024-48990**
+The application is vulnerable to **[CVE-2024-48990](https://github.com/pentestfunctions/CVE-2024-48990-PoC-Testing)**
 
 We need 2 session to work the CVE, one for trigger and one for capture, so create another session through rev shell
 
