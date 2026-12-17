@@ -57,7 +57,7 @@ We found this script snippet `/invite` page source code.
 
 ![TwoMillion screenshot 5](twomillion-05.png)
 
-this code obufuscated and minified we can use de4js or something else for convert to readable format.
+this code obufuscated and minified we can use [de4js](https://lelinhtinh.github.io/de4js/) or something else for convert to readable format.
 
 Also if we use change eval() with console.log() we can read it on console itself.  
 
@@ -337,7 +337,7 @@ admin@2million:/var/mail$
 
 ### **OverlayFS**
 
-A system is likely to be vulnerable if it has a kernel version lower than `6.2`. **`CVE-2023-0386`**
+A system is likely to be vulnerable if it has a kernel version lower than `6.2`. [**`CVE-2023-0386`**](https://github.com/puckiestyle/CVE-2023-0386)
 
 ```text
 admin@2million:/tmp/CVE-2023-0386$ ls -la
