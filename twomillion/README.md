@@ -10,7 +10,7 @@ Published version: [HTB TwoMillion: Linux Machine Writeup](https://nab6eel.githu
 
 ## Difficulty: Easy
 
-# Enumeration
+## Enumeration
 
 ---
 
@@ -105,7 +105,7 @@ From the data we got a invite code, We try that on
 
 ![TwoMillion screenshot 8](twomillion-08.png)
 
-# Foothold
+## Foothold
 
 ---
 
@@ -331,7 +331,7 @@ admin@2million:/var/mail$
 
 ```
 
-# Privilage Escalation
+## Privilege Escalation
 
 ---
 
