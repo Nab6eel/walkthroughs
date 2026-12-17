@@ -12,3 +12,4 @@ these writeups live on the research site at
 - [TwoMillion (HTB Linux, Easy)](twomillion/README.md): invite code generation,
   API admin escalation, VPN command injection, and OverlayFS CVE-2023-0386
   privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-twomillion-linux-writeup/)
+- [Conversor (HTB Linux, Easy)](conversor/README.md): XSLT RCE via lxml, cronjob exploitation, MD5 hash cracking, and needrestart CVE-2024-48990 privilege escalation to root. [Published writeup](https://nab6eel.github.io/htb-conversor-linux-writeup/)
