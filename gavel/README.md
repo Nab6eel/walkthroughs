@@ -3,7 +3,7 @@
 > Machine: [Gavel](https://app.hackthebox.com/machines/Gavel) (HTB Linux)
 > Notion: [Gavel](https://app.notion.com/p/2bece541ac8980e6b245f856b6dec266)
 
-## Difficulty: Easy
+## Difficulty: Medium
 
 ## Enumeration
 
