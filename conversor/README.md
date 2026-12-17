@@ -233,7 +233,7 @@ Upload the file wait for Cron to execute
 www-data@conversor:~$
 ```
 
-It worked and got the revshell!
+It worked and got the rev shell!
 
 ### /etc/passwd
 
@@ -391,7 +391,7 @@ fismathack@conversor:~$
 
 The application is vulnerable to **CVE-2024-48990**
 
-We need 2 session to work the CVE, one for trigger and one for capture, so create a another session through revshell
+We need 2 session to work the CVE, one for trigger and one for capture, so create another session through rev shell
 
 ### No gcc Found
 
