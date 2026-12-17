@@ -59,11 +59,11 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 ## PORT 80 HTTP
 
-![Browsed screenshot 1](https://app.notion.com/signed/attachment%3A9b21da9f-3e77-4251-aa6a-5f8aa9788e46%3Aimage.png?table=block&id=2e6ce541-ac89-8041-99e1-f2558334426a&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 1](browsed-01.png)
 
-![Browsed screenshot 2](https://app.notion.com/signed/attachment%3A36172e28-f745-41f1-9ae4-34bf31a973c8%3Aimage.png?table=block&id=2e6ce541-ac89-807c-945e-d3e1b5c718fa&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 2](browsed-02.png)
 
-![Browsed screenshot 3](https://app.notion.com/signed/attachment%3Acbb46082-08fe-4061-9ef3-8f3507b5a75f%3Aimage.png?table=block&id=2e6ce541-ac89-8018-936e-fc51103ec10e&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 3](browsed-03.png)
 
 ### Dirsearch
 
@@ -90,25 +90,25 @@ Target: http://10.10.8.1/
 [23:49:19] 200 -    7KB - /upload.php
 ```
 
-![Browsed screenshot 4](https://app.notion.com/signed/attachment%3A07008587-5471-43db-bebe-e51619309874%3Aimage.png?table=block&id=2e6ce541-ac89-80b7-a90d-d1babcbe5451&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 4](browsed-04.png)
 
-![Browsed screenshot 5](https://app.notion.com/signed/attachment%3A8e3a538c-f00f-481f-8374-ab2facedbd90%3Aimage.png?table=block&id=2e6ce541-ac89-80ae-ad24-cae4a3772fbb&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 5](browsed-05.png)
 
-![Browsed screenshot 6](https://app.notion.com/signed/attachment%3A634eb392-078f-44fb-a6e3-5adca151ac8d%3Aimage.png?table=block&id=2e6ce541-ac89-803f-b744-e065178e78b4&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 6](browsed-06.png)
 
-![Browsed screenshot 7](https://app.notion.com/signed/attachment%3Aa6fc18e7-0dc4-4803-b684-592d18146e77%3Aimage.png?table=block&id=2e6ce541-ac89-80d2-adb3-c93d18e5c775&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 7](browsed-07.png)
 
-![Browsed screenshot 8](https://app.notion.com/signed/attachment%3Aa6988a5c-ba51-4302-b260-4a6e31bba0a0%3Aimage.png?table=block&id=2e6ce541-ac89-80fe-9a1f-c4e99725f308&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 8](browsed-08.png)
 
-![Browsed screenshot 9](https://app.notion.com/signed/attachment%3Ac2e462f4-6320-4cd7-b783-3cdd07ae3401%3Aimage.png?table=block&id=2e6ce541-ac89-80e7-897a-d0507a56ea1e&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 9](browsed-09.png)
 
-![Browsed screenshot 10](https://app.notion.com/signed/attachment%3A216ed36a-59fe-4878-a141-7a6f6ff8c860%3Aimage.png?table=block&id=2e6ce541-ac89-809e-b2a2-cd23734d2cb7&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 10](browsed-10.png)
 
 The `/routines/<rid>` endpoint calls `subprocess.run(["./routines.sh", rid])`.
 
 The bash script `routines.sh` uses arithmetic comparison: `[[ "$1" -eq 0 ]]`, `[[ "$1" -eq 1 ]]`, etc.
 
-**The Problem:** In Bash, the `-eq` operator triggers arithmetic evaluation of both sides. When Bash evaluates arithmetic contexts like `[[ "$1" -eq 0 ]]`, it doesn't just compare numbers—it **executes variable expansions and command substitutions** inside the expression.
+**The Problem:** In Bash, the `-eq` operator triggers arithmetic evaluation of both sides. When Bash evaluates arithmetic contexts like `[[ "$1" -eq 0 ]]`, it doesn't just compare numbers: it **executes variable expansions and command substitutions** inside the expression.
 
 ### The Exploit Mechanism
 
@@ -258,9 +258,9 @@ function fireExploit() {
 larry@browsed:~/markdownPreview$
 ```
 
-![Browsed screenshot 11](https://app.notion.com/signed/attachment%3Ab19da04f-cdb6-4ad4-8949-afe61df84807%3Aimage.png?table=block&id=2e7ce541-ac89-8022-bcac-fc33b6c77956&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 11](browsed-11.png)
 
-![Browsed screenshot 12](https://app.notion.com/signed/attachment%3A9cbf9d16-7a7b-4072-bb14-774f3e7b9c18%3Aimage.png?table=block&id=2e7ce541-ac89-801a-9600-fc19737209c9&spaceId=b604bca9-3474-41ac-8989-56463bc4612f&cache=v2&imgBuildSrc=get_file_download_urls)
+![Browsed screenshot 12](browsed-12.png)
 
 ```text
 larry@browsed:/opt/extensiontool$ ls -la
@@ -316,7 +316,7 @@ While enumerating as `larry`, we found `/opt/extensiontool/` which runs as root 
 2. Create a malicious `extension_utils.py` that spawns a root shell (e.g., `cp /bin/bash /tmp/rootbash && chmod 4755 /tmp/rootbash`)
 3. Compile it to `.pyc` and patch the header to match the original mtime and size
 3. Replace the cached `.pyc` file
-4. Trigger the sudo command — Python loads the poisoned bytecode as root
+4. Trigger the sudo command :  Python loads the poisoned bytecode as root
 
 ```text
 #!/bin/bash
