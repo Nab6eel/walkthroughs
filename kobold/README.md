@@ -187,9 +187,7 @@ References:
 
 The MCPJam Inspector has an RCE vulnerability (CVE-2026-23744) in the `/api/mcp/connect` endpoint. The endpoint accepts a `serverConfig` with a `command` and `args` that are executed without validation.
 
-![Kobold screenshot 2](kobold-02.png)
 
-![Kobold screenshot 3](kobold-03.png)
 
 ### Exploitation
 
@@ -209,9 +207,7 @@ penelope -p 4444
 # Got reverse shell as ben
 ```
 
-![Kobold screenshot 2](kobold-02.png)
 
-![Kobold screenshot 3](kobold-03.png)
 
 ## Initial Foothold: ben
 
