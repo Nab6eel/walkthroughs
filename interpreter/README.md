@@ -97,7 +97,7 @@ The web interface on ports 80 (HTTP) and 443 (HTTPS) runs a **Mirth Connect** in
 
 ### CVE-2023-43208: Pre-Auth RCE via Java Deserialization
 
-The Mirth Connect version **4.4.0** is vulnerable to **CVE-2023-43208** — a pre-authentication Remote Code Execution via Java deserialization in the `/api/users` endpoint.
+The Mirth Connect version **4.4.0** is vulnerable to **CVE-2023-43208**: a pre-authentication Remote Code Execution via Java deserialization in the `/api/users` endpoint.
 
 **Vulnerability Details:**
 - The `/api/users` endpoint accepts XML data
@@ -127,10 +127,9 @@ The exploit:
 
 ```bash
 penelope -p 4444
-# Got reverse shell as mirth user
+### Got reverse shell as mirth user
 ```
 
-![Interpreter screenshot 1](interpreter-01.png)
 
 ### Post-Exploitation: Mirth Connect Configuration
 
@@ -204,7 +203,7 @@ Password cracked: **snowflake1**
 
 ```bash
 ssh sedric@interpreter.htb
-# Password: snowflake1
+### Password: snowflake1
 ```
 
 ## Privilege Escalation: Flask eval SSTI
@@ -215,7 +214,7 @@ ssh sedric@interpreter.htb
 sedric@interpreter:/tmp$ cat /usr/local/bin/notif.py
 ```
 
-The `/usr/local/bin/notif.py` is a Flask server running on localhost:54321 with an `/addPatient` endpoint. It accepts XML data, parses it, and uses `eval()` on a template string — a **Server-Side Template Injection (SSTI)** via `eval()`.
+The `/usr/local/bin/notif.py` is a Flask server running on localhost:54321 with an `/addPatient` endpoint. It accepts XML data, parses it, and uses `eval()` on a template string: a **Server-Side Template Injection (SSTI)** via `eval()`.
 
 Key vulnerability in `template()` function:
 ```python
@@ -232,7 +231,7 @@ def template(first, last, sender, ts, dob, gender):
         return f"[EVAL_ERROR] {e}"
 ```
 
-The regex allows characters like `{` `}` `'` `"` `(` `)` `=` `+` `/` — enough to craft a payload.
+The regex allows characters like `{` `}` `'` `"` `(` `)` `=` `+` `/`: enough to craft a payload.
 
 ### Exploitation: SSTI via eval()
 
@@ -265,12 +264,11 @@ print(urllib.request.urlopen(req).read())
 
 ```bash
 penelope -p 4444
-# Got reverse shell as root
+### Got reverse shell as root
 ```
 
-![Interpreter screenshot 2](interpreter-02.png)
 
-## Root Achieved!
+## Root Achieved
 
 ```bash
 root@interpreter:/usr/local/bin# id
