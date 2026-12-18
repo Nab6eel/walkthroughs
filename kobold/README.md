@@ -177,9 +177,9 @@ Two subdomains found:
 - `mcp.kobold.htb` - MCPJam Inspector
 - `bin.kobold.htb` - Binary repository
 
-### mcp.kobold.htb — MCPJam Inspector (CVE-2026-23744)
+### mcp.kobold.htb: MCPJam Inspector (CVE-2026-23744)
 
-The `mcp.kobold.htb` subdomain hosts **MCPJam Inspector** — a Model Context Protocol (MCP) inspector tool.
+The `mcp.kobold.htb` subdomain hosts **MCPJam Inspector**: a Model Context Protocol (MCP) inspector tool.
 
 References:
 - [GitHub Security Advisory GHSA-232v-j27c-5pp6](https://github.com/MCPJam/inspector/security/advisories/GHSA-232v-j27c-5pp6)
