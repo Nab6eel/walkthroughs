@@ -1,6 +1,6 @@
-# HTB PUPPY: Windows AD Machine Writeup
+# HTB Puppy: Windows AD Machine Writeup
 
-> Machine: [PUPPY](https://app.hackthebox.com/machines/PUPPY) (HTB Windows AD)
+> Machine: [Puppy](https://app.hackthebox.com/machines/Puppy) (HTB Windows AD)
 
 ## Difficulty: Medium
 

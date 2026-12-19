@@ -1,6 +1,6 @@
-# HTB DRIVER: Windows Machine Writeup
+# HTB Driver: Windows Machine Writeup
 
-> Machine: [DRIVER](https://app.hackthebox.com/machines/DRIVER) (HTB Windows)
+> Machine: [Driver](https://app.hackthebox.com/machines/Driver) (HTB Windows)
 
 ## Difficulty: Easy
 
